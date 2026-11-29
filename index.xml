@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>知识库</title>
+      <link>https://tianalei.github.io/kb</link>
+      <description>最近的10条笔记 on 知识库</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>标签索引</title>
+    <link>https://tianalei.github.io/kb/tags/</link>
+    <guid>https://tianalei.github.io/kb/tags/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sun, 29 Nov 2026 06:28:35 GMT</pubDate>
+  </item><item>
+    <title>知识库</title>
+    <link>https://tianalei.github.io/kb/</link>
+    <guid>https://tianalei.github.io/kb/</guid>
+    <description><![CDATA[ 这是我公开的一部分概念笔记。每个概念一页，页面之间按关系互相链接，右边的图谱可以点着逛。. ]]></description>
+    <pubDate>Sun, 29 Nov 2026 06:28:25 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
